@@ -1,0 +1,21 @@
+{
+  "sessionState": {
+    "intent": {
+      "name": "Translation_Intent",
+      "slots": {
+        "text": {
+          "value": {
+            "interpretedValue": "Hello",
+            "originalValue": "Hello"
+          }
+        },
+        "language": {
+          "value": {
+            "interpretedValue": "French",
+            "originalValue": "French"
+          }
+        }
+      }
+    }
+  }
+}
